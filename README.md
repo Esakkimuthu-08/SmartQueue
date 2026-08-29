@@ -282,14 +282,14 @@ SmartQueue/
 
 ```bash
 git clone <YOUR-GITHUB-REPOSITORY-URL>
-cd SmartQueue
+cd SmartQueueDb
 ```
 
 ---
 
 ## 🗄️ Database Setup
 
-SmartQueue uses Microsoft SQL Server with Entity Framework Core.
+SmartQueueDb uses Microsoft SQL Server with Entity Framework Core.
 
 ### 1. Configure the connection string
 
