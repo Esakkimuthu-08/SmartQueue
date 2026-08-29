@@ -379,7 +379,7 @@ The API can be tested using Swagger.
 Open another terminal:
 
 ```bash
-cd frontend
+cd frontend/Hackathon
 ```
 
 Install dependencies:
